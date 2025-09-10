@@ -15,3 +15,6 @@ Para realizar un buen desarrollo del modelo, es necesario entender los principio
 ![¿Cuál es el tipo de aprendizaje ¿Si es aprendizaje supervisado, indicar qué se predice ¿Cuáles son los posibles resultados de la tarea de aprendizaje ¿Cuándo se observan los resultados de esta tar_page-0002](https://github.com/user-attachments/assets/5f355378-8caa-4fd8-8f4c-98d195bcc1aa)
 
 Para ver en detalle el canvas se puede acceder a él desde este link: [Canvas Aprendizaje Automático](https://www.canva.com/design/DAGx8UBpTfA/b15j2-ID6HJ6A8Pn634UQg/view?utm_content=DAGx8UBpTfA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd719f057c6)
+
+## Entendimiento y preparación de datos - Modelado y evaluación
+En este caso, el entendimiento y preparación de los datos esta fuertemente correlacionado con el desarrollo de los modelos para la tarea de aprendizaje automático, por lo tanto todo su desarallo puede ser encontrado en el siguiente notebook dentro del repositorio. Cabe aclarar de que en caso que se desee ejecutar el notebook nuevamente, este debe estar en una carpeta con los datos para garantizar el funcionamiento correcto del notebook. 
