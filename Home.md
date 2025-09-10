@@ -1,11 +1,15 @@
 # Proyecto 1: Clasificación de las opiniones de la ciudadanía con los Objetivos de Desarrollo
 Sostenible (ODS) 1, 3 y 4
 
-**Líder de Proyecto y Negocio:** Maria Alejandra Angulo Mejia 
+## Trabajo en Grupo 
 
-**Líder de datos:** Laura Sofia Murcia Carreño
+El grupo está conformado por 3 personas:
 
-**Líder de analítica:** David Tobón Molina
+**Líder de Proyecto y Negocio:** Maria Alejandra Angulo Mejia. Encargada de definir las fechas de reuniones, pre-entregables del grupo e interceder por la carga equitativa y la buena conviencia dentro del grupo. Asimismo, se encarga de subir la entrega y revisar la completitud del mismo. Bajo esta misma tarea, es responsable de resolver el problema identificado y ver que el desarrollo de la tarea está alineado con las necesidades del negocio. 
+
+**Líder de datos:** David Tobón Molina. Encargado de gestionar los datos que se van a usar en el proyecto y de las asignaciones de tareas sobre datos. Deben estar disponibles para todo el grupo y garantizar la entrega en el repositorio. Debe dar el visto bueno final después del entendimiento y preparamiento de los datos, para empezar a manipularlos. 
+
+**Líder de analítica:** Laura Sofia Murcia Carreño. Encargada de distribuir las tareas de analítica del grupo. Se encarga de verificar que los entregables cumplen con los estándares de análisis y que se tiene el mejor modelo posible según las restricciones existentes. 
 
 ## Canvas de aprendizaje automático
 
@@ -20,3 +24,7 @@ Para ver en detalle el canvas se puede acceder a él desde este link: [Canvas Ap
 En este caso, el entendimiento y preparación de los datos esta fuertemente correlacionado con el desarrollo de los modelos para la tarea de aprendizaje automático, por lo tanto todo su desarallo puede ser encontrado en el siguiente notebook dentro del repositorio. Cabe aclarar de que en caso que se desee ejecutar el notebook nuevamente, este debe estar en una carpeta con los datos para garantizar el funcionamiento correcto del notebook. 
 
 [Notebook Entendimiento y Modelado ](https://github.com/BILabsAndProjects/Proyecto1/blob/2d02fc0ad8cf4cd701ade24257dff4861668e77d/exploracion_datos.ipynb)
+
+## Resultados 
+
+## Reflexión del grupo 
