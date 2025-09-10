@@ -1,7 +1,17 @@
-Proyecto 1
+# Proyecto 1: Clasificación de las opiniones de la ciudadanía con los Objetivos de Desarrollo
+Sostenible (ODS) 1, 3 y 4
 
 **Líder de Proyecto y Negocio:** Maria Alejandra Angulo Mejia 
 
 **Líder de datos:** Laura Sofia Murcia Carreño
 
-**Líder de analítica:** David Tobón Molina: 
+**Líder de analítica:** David Tobón Molina
+
+## Canvas de aprendizaje automático
+
+Para realizar un buen desarrollo del modelo, es necesario entender los principios del negocio y comprender cuales son las ventajas de incorporar dicho modelo en el negocio. Para esto se desarrolla el siguiente Canvas de aprendizaje automático
+
+![¿Cuál es el tipo de aprendizaje ¿Si es aprendizaje supervisado, indicar qué se predice ¿Cuáles son los posibles resultados de la tarea de aprendizaje ¿Cuándo se observan los resultados de esta tar_page-0001](https://github.com/user-attachments/assets/d7011a4e-e378-4f86-9a77-c44734f3a7aa)
+![¿Cuál es el tipo de aprendizaje ¿Si es aprendizaje supervisado, indicar qué se predice ¿Cuáles son los posibles resultados de la tarea de aprendizaje ¿Cuándo se observan los resultados de esta tar_page-0002](https://github.com/user-attachments/assets/87ebb258-98a6-420e-b537-a5e1f84f3197)
+
+Para ver en detalle el canvas se puede acceder a él desde este link: [Canvas Aprendizaje Automático](https://www.canva.com/design/DAGx8UBpTfA/b15j2-ID6HJ6A8Pn634UQg/view?utm_content=DAGx8UBpTfA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd719f057c6)
