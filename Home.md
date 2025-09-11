@@ -1,5 +1,4 @@
-# Proyecto 1: Clasificación de las opiniones de la ciudadanía con los Objetivos de Desarrollo
-Sostenible (ODS) 1, 3 y 4
+# Proyecto 1: Clasificación de las opiniones de la ciudadanía con los Objetivos de Desarrollo Sostenible (ODS) 1, 3 y 4
 
 ## Trabajo en Grupo 
 
