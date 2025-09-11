@@ -28,3 +28,32 @@ En este caso, el entendimiento y preparación de los datos esta fuertemente corr
 ## Resultados 
 
 ## Reflexión del grupo 
+
+Al inicio de esta Wiki se determinaron las responsabilidades de cada uno de los integrantes, a continuación se hace una reflexión del trabajo de cada uno 
+
+**Líder de Proyecto y Negocio:** Maria Alejandra Angulo Mejia. 
+
+Encargada de la revisión de las representaciones N-Gram y de Document Similarity, además de integrar el algoritmo Multinomial Naïve Bayes (MNB). También tuvo la responsabilidad de supervisar las preentregas del grupo y de verificar que el Canvas fuera coherente con el negocio descrito.
+
+En promedio, dedicó 12 horas distribuidas en 2 semanas para realizar todas las tareas mencionadas, incluyendo su documentación y análisis. Uno de los principales retos fue comprender cómo probar diferentes representaciones del texto en el algoritmo MNB. Este desafío se resolvió mediante la consulta de la documentación de [CountVectorizer de scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html) y [TfidfVectorizer de scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html), además de apoyarse en el libro Text Analytics with Python: A Practitioner's Guide to Natural Language Processing [1]. 
+
+Finalmente, se utilizó inteligencia artificial para optimizar las visualizaciones, reduciendo el espacio dentro del notebook y mejorando su presentación para facilitar la lectura por parte del usuario. Asimismo, se aplicaron correcciones de estilo en los casos en que el mensaje no resultaba del todo claro.
+
+**Líder de datos:** David Tobón Molina. 
+
+**Líder de analítica:** Laura Sofia Murcia Carreño.
+
+
+
+## Distribución de la carga 
+
+| Integrante                   | Carga   |
+|------------------------------|---------|
+| Maria Alejandra Angulo Mejia | 33.33%  |
+| David Tobón Molina           | 33.33%  |
+| Laura Sofia Murcia Carreño   | 33.33%  |
+
+## Bibliografía
+
+[1] D. Sarkar, "Text Classification," in *Text Analytics with Python: A Practitioner's Guide to Natural Language Processing*, 2nd ed. Berkeley, CA, USA: Apress, 2019, ch. 4.
+
