@@ -2,7 +2,11 @@
 
 ## Trabajo en Grupo 
 
-El grupo está conformado por 3 personas:
+### Integrantes:
+* Maria Alejandra Angulo Mejía
+* Laura Sofía Murcia Carreño
+* David Tobón Molina
+
 
 **Líder de Proyecto y Negocio:** Maria Alejandra Angulo Mejia. Encargada de definir las fechas de reuniones, pre-entregables del grupo e interceder por la carga equitativa y la buena conviencia dentro del grupo. Asimismo, se encarga de subir la entrega y revisar la completitud del mismo. Bajo esta misma tarea, es responsable de resolver el problema identificado y ver que el desarrollo de la tarea está alineado con las necesidades del negocio. 
 
