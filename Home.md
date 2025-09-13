@@ -65,6 +65,13 @@ Siguiendo así, para elegir adecuadamente el modelo se revisan los resultados qu
 
 A partir de esta gráfica, se puede analizar a detalle que sucede con esta clase en cada modelo. En cuanto a precisión, los mejores resultados se obtienen al usar regresión logística y arboles de decisión con unigramas. En cuanto a recall, el mejor modelo es multinomial naive bayes con unigramas. En general, la métrica que menos se favorece en todos los modelos es el recall, esto indica que se tiende a tener una menor relación entre todos los que se debían detectar y los que se detectaron. Al analizar la gráfica se puede ver que el modelo de regresión logística con unigramas es el que ofrece un mejor balance entre precisión y recall. Por lo que se puede seguir apoyando como el mejor modelo global. Este análisis especifico resultaba importante puesto que en caso de que las métricas para la clase en particular variaran demasiado, se podía llegar a considerar el uso de otro modelo que garantizará resultados más uniformes entre clases. 
 
+Finalmente, se realizó una gráfica de comparación entre todos los modelos con las 3 métricas más relevantes: F1-score, precisión y recall. Al revisar todos los modelos, se puede ver que hay una ligera superioridad del modelo de regresión logística con unigramas, con respecto a los demás modelos. Esto permite definir que es el mejor modelo para este caso en particular. Sin embargo, otros modelos como Multinomial Naive Bayes con unigramas ofrecen resultados muy similares para este problema.  
+
+<img width="1089" height="490" alt="image" src="https://github.com/user-attachments/assets/936bd487-fb56-4acc-89b0-b3ef84c67f47" />
+
+Ya que se ha escogido el mejor modelo, se genera la matriz de confusión correspondiente a aplicar este modelo sobre los datos de prueba. Como se puede ver 
+
+![WhatsApp Image 2025-09-13 at 4 56 32 PM](https://github.com/user-attachments/assets/a154fe5f-c6c6-4697-9dd5-9a6f480106d9)
 
 ## Reflexión del grupo 
 
