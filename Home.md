@@ -57,8 +57,13 @@ Finalmente, al implementar el modelo de random forest se utilizó TF-IDF y N-M g
 
 A partir de los resultados de cada modelo, se generó una comparación entre sus diferentes métricas para determinar el modelo más adecuado para el problema. Este proceso se apoya de diversas gráficas. En primer lugar, dentro de la figura a continuación se puede ver la gráfica que compara los valores de F1 Score para los distintos modelos. Como se puede ver, el mejor modelo a partir de esta métrica es la regresión logística con unigramas. Se considera primordial el análisis sobre el F1-Score ya que este da el balance entre recall y precisión, lo que resulta útil en este caso en donde puede ser benefico para el negocio contar con este equilibrio de prioridades. 
 
-<img width="1189" height="790" alt="image" src="https://github.com/user-attachments/assets/508192f4-a4cd-4596-9f0a-3eb8c68c5956" />
+<img width="689" height="490" alt="image" src="https://github.com/user-attachments/assets/508192f4-a4cd-4596-9f0a-3eb8c68c5956" />
 
+Siguiendo así, para elegir adecuadamente el modelo se revisan los resultados que se obtiene para la clase 1, la cual como se mencionó previamente es de la que menos datos se tiene. Para esto, se hace uso de uan gráfica de precisión y recall enfocada en la clase minoritaria. 
+
+<img width="689" height="490" alt="image" src="https://github.com/user-attachments/assets/d35f5b76-9990-4d4d-b7d7-d05e518354a6" />
+
+A partir de esta gráfica, se puede analizar a detalle que sucede con esta clase en cada modelo. En cuanto a precisión, los mejores resultados se obtienen al usar regresión logística y arboles de decisión con unigramas. En cuanto a recall, el mejor modelo es multinomial naive bayes con unigramas. En general, la métrica que menos se favorece en todos los modelos es el recall, esto indica que se tiende a tener una menor relación entre todos los que se debían detectar y los que se detectaron. Al analizar la gráfica se puede ver que el modelo de regresión logística con unigramas es el que ofrece un mejor balance entre precisión y recall. Por lo que se puede seguir apoyando como el mejor modelo global. Este análisis especifico resultaba importante puesto que en caso de que las métricas para la clase en particular variaran demasiado, se podía llegar a considerar el uso de otro modelo que garantizará resultados más uniformes entre clases. 
 
 
 ## Reflexión del grupo 
