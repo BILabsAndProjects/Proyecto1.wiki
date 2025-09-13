@@ -66,7 +66,8 @@ Finalmente, se utilizó inteligencia artificial para optimizar las visualizacion
 
 **Líder de analítica:** Laura Sofia Murcia Carreño.
 
-
+En esta entrega la responsabilidad que asumió fue respecto a la implementación de TF-IDF y Word2Vec. Además de implementar el modelo de regresión logística para los diferentes métodos de extracción de features que se desarrollaron. Adicionalmente, tuvo como responsabilidad evaluar que las métricas que se utilizaron fueran las adecuadas, ayudar en la creación de una presentación adecuada para transmitir efectivamente los resultados y documentar resultados con su debido análisis. Dentro del desarrollo de este proyecto se invirtió alrededor de 8 horas distribuidas dentro de 2 semanas.
+En cuanto al uso de inteligencia artificial generativa, esta se utilizo principalmente como mecanismo de refinamiento de estilos para la entrega. 
 
 ## Distribución de la carga 
 
