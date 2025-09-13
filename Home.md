@@ -43,6 +43,7 @@ En cuanto a los pasos que se realizaron para preparar los datos, estos se listan
 
 ## Resultados 
 Los métodos de extracción de features utilizados fueron: N-M gramas (1-3, y 1-5), TF-IDF, document similarity y word2vec. De estos métodos, se utilizaron principalmente N-M gramas y TF-IDF debido a su facilidad de adaptarse a los modelos que se realizaron. 
+
 Los 3 modelos elegidos para implementar fueron: Multinomial Naive Bayes, Regresión Logística y Arboles de Decisión. Sobre estos diferentes métodos de extracción de features y modelos, se eligió el que presentó el mejor desempeño. A continuación se comentan los resultados de cada modelo, para luego hacer enfasis en el escogido y sus resultados finales. 
 ### Multinomial Naive Bayes 
 Este modelo se implementó con N-M gramas de (1,1), (1,3) y (1,5) y TF-IDF. Si bien las diferentes variaciones mantuvieron resultados muy altos, la mejor para este caso fue con n-m grama de (1,1), es decir con BoW, en donde se alcanzaron métricas de 96.8% en F1 score y de 96.9% y 96.7% en precisión y recall respectivamente. 
@@ -69,7 +70,7 @@ Finalmente, se realizó una gráfica de comparación entre todos los modelos con
 
 <img width="1089" height="490" alt="image" src="https://github.com/user-attachments/assets/936bd487-fb56-4acc-89b0-b3ef84c67f47" />
 
-Ya que se ha escogido el mejor modelo, se genera la matriz de confusión correspondiente a aplicar este modelo sobre los datos de prueba. Como se puede ver 
+Ya que se ha escogido el mejor modelo, se genera la matriz de confusión correspondiente a aplicar este modelo sobre los datos de prueba. Como se puede ver los resultados del modelo son muy buenos, en donde la gran mayoría de las predicciones son correctas. Dentro de la clase 1, se puede ver que solo hay 2 predicciones incorrectas, cada 1 perteneciente a una de las otras clases. La clase del ODS 3 obtuvo 124 predicciones correctas y 5 incorrectas, de las cuales 4 fueron asignadas a la clase 1 y 1 a la clase del ODS 4. Finalmente, la clase 3 logró 155 predicciones correctas y 2 incorrectas, las cuales ambas fueron asignadas a la clase 1. Los resultados son muy buenos para este modelo, pero dejan ver que el desbalance de clases si llega a tener ciertos efectos en cuanto la mayor cantidad de errores se genera al asignar erroneamente datos a la clase 1. Esto puede atribuirse a que es la clase con menor cantidad de datos lo que hace que sea más dificil diferenciar cuándo un documento pertenece o no a esta clase. 
 
 ![WhatsApp Image 2025-09-13 at 4 56 32 PM](https://github.com/user-attachments/assets/a154fe5f-c6c6-4697-9dd5-9a6f480106d9)
 
