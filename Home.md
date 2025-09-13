@@ -92,7 +92,11 @@ En promedio, dedicó 12 horas distribuidas en 2 semanas para realizar todas las 
 
 Finalmente, se utilizó inteligencia artificial para optimizar las visualizaciones, reduciendo el espacio dentro del notebook y mejorando su presentación para facilitar la lectura por parte del usuario. Asimismo, se aplicaron correcciones de estilo en los casos en que el mensaje no resultaba del todo claro.
 
-**Líder de datos:** David Tobón Molina. 
+**Líder de datos:** David Tobón Molina.
+
+Tuvo la labor de realizar la etapa de entendimiento y pre-procesamiento de datos previo a la extracción de características, así como el análisis de las palabras con mayor importancia. Adicionalmente se encargó de implementar el modelo de **Árbol de Decisión** y posteriormente el *Random Forest**. Por último, estuvo a cargo del recopilado y visualización de resultados, así como de el entrenamiento final del modelo y generación de predicciones sobre los datos de prueba. Su desarrollo tomó alrededor de 8 horas distribuidas en 2 sesiones durante las 2 semanas. 
+
+Por su parte, se sirvió de la IA Generativa para decorar las visualizaciones, y lograr un aspecto visual cohesivo y completo. Además, la utilizó para conocer los métodos actuales de comprobación del idioma de los textos en Python.
 
 **Líder de analítica:** Laura Sofia Murcia Carreño.
 
