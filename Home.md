@@ -42,7 +42,13 @@ En cuanto a los pasos que se realizaron para preparar los datos, estos se listan
 * Se eliminaron stop word dentro de cada documento
 
 ## Resultados 
-Los métodos de extracción de features utilizados fueron: N-M gramas (1-3, y 1-5), TF-IDF, document similarity y word2vec. De estos métodos, se utilizaron principalmente N-M gramas y TF-IDF debido a su facilidad de adaptarse a los modelos que se realizaron. 
+Los métodos de extracción de features utilizados fueron: N-M gramas (1-3, y 1-5), TF-IDF, document similarity y word2vec. De estos métodos, se utilizaron principalmente N-M gramas y TF-IDF debido a su facilidad de adaptarse a los modelos que se realizaron. Estos métodos se eligieron en parte por los resultados obtenidos dentro del entendimiento de datos en donde se puede ver que hay una diferencia clara entre las palabras más comunes que se utilizan en los comentarios de cada clase, lo que permite que estos métodos lleguen a ser muy bueno para un problema de este tipo. En la gráfica a continuación, se puede ver la distribución de las 20 palabras más comunes según cada clase. Como se puede ver, para la clase 1 la palabra pobreza es la más influyente, para el ODS 3 las palabras salud y atención son las más representativas y para el ODS 4 las palabras educación, estudiantes y escuelas son las que más aparecen. 
+<img width="790" height="1190" alt="image" src="https://github.com/user-attachments/assets/0aa8acf5-cbd2-435a-ac69-381bb0838127" />
+
+Como los métodos de extracción de features con N-M gramas y TF-IDF son los que más se utilizaron se incluyen gráficas en las que se ve como clasifican el valor de las palabras más comunes para cada clase. Como se puede ver dentro de las diferentes gráficas, las palabras más comunes por clase a partir de los valores de importancia con los que se extrajeron las features siguen siendo congruentes con el análisis general. Esto permite ver que estas características que pueden resultar altamente relevantes para la clasificación de texto se preservan mediante estos métodos. 
+<img width="1489" height="397" alt="image" src="https://github.com/user-attachments/assets/f752b69e-6ff5-4a47-a853-682e01d2a0ad" />
+<img width="1489" height="396" alt="image" src="https://github.com/user-attachments/assets/13ce54b7-e54f-49fa-9337-7502d400c5d8" />
+<img width="989" height="1490" alt="image" src="https://github.com/user-attachments/assets/05cb8c2a-d23b-46ec-ae9b-cc439c78f846" />
 
 Los 3 modelos elegidos para implementar fueron: Multinomial Naive Bayes, Regresión Logística y Arboles de Decisión. Sobre estos diferentes métodos de extracción de features y modelos, se eligió el que presentó el mejor desempeño. A continuación se comentan los resultados de cada modelo, para luego hacer enfasis en el escogido y sus resultados finales. 
 ### Multinomial Naive Bayes 
