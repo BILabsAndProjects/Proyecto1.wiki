@@ -55,7 +55,11 @@ Finalmente, al implementar el modelo de random forest se utilizó TF-IDF y N-M g
 
 ### Selección y análsis del mejor modelo
 
-A partir de los resultados de cada modelo, se generó una comparación entre sus diferentes métricas para determinar el modelo más adecuado para el problema. Este proceso se apoya de diversas gráficas 
+A partir de los resultados de cada modelo, se generó una comparación entre sus diferentes métricas para determinar el modelo más adecuado para el problema. Este proceso se apoya de diversas gráficas. En primer lugar, dentro de la figura a continuación se puede ver la gráfica que compara los valores de F1 Score para los distintos modelos. Como se puede ver, el mejor modelo a partir de esta métrica es la regresión logística con unigramas. Se considera primordial el análisis sobre el F1-Score ya que este da el balance entre recall y precisión, lo que resulta útil en este caso en donde puede ser benefico para el negocio contar con este equilibrio de prioridades. 
+
+<img width="1189" height="790" alt="image" src="https://github.com/user-attachments/assets/508192f4-a4cd-4596-9f0a-3eb8c68c5956" />
+
+
 
 ## Reflexión del grupo 
 
