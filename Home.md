@@ -82,15 +82,26 @@ Ya que se ha escogido el mejor modelo, se genera la matriz de confusión corresp
 
 ![WhatsApp Image 2025-09-13 at 4 56 32 PM](https://github.com/user-attachments/assets/a154fe5f-c6c6-4697-9dd5-9a6f480106d9)
 
-Los resultados del modelo permitieron clasificar las opiniones en función de los ODS más mencionados. Entre ellos, se destacan principalmente el ODS 3 (Salud y Bienestar) y el ODS 4 (Educación de Calidad), lo que evidencia que la comunidad percibe estos temas como prioritarios.
+### Interpretabilidad
+
+<img width="1189" height="790" alt="image" src="https://github.com/user-attachments/assets/4e8fc62f-1296-482c-b343-2a99ebd69c2b" />
+
+Como se observa en la figura previa, las características con mayores coeficientes no son necesariamente las mismas que se observan durante el entendimiento de datos. Esto puede deberse a que estas características/palabras son más específicas y únicas de cada clase, por ejemplo *mackenbach* puede hacer referencia a Johan Mackenbach, un Catedrático de Salud Pública en el Departamento de Salud Pública del Centro Médico Universitario Erasmus MC en Rotterdam (Países Bajos) [2] que ha tenido puestos imporantes dirigiendo políticas de salud en su país, por lo que cuando este aparece en una instancia, se encuentra un fuerte indicio de que la opinión de la instancia sea sobre el ODS 3 (Salud y Bienestar). Asi mismo, la OCDE (Organización para la Cooperación y el Desarrollo Económico) es una organización internacional que reúne a países con economías de mercado y sistemas políticos democráticos para promover políticas que fomenten la prosperidad, la igualdad, las oportunidades y el bienestar [3], por lo que su presencia en una opinión seguramente indicará que esta es sobre el ODS 1 (Fin de la Pobreza). De todos modos, se encuentran varias caractarísticas con coeficientes grandes que pueden aparecer en opiniones de varios ODS, por ejemplo *perpetuado*, *muestras* y "abarca".
+
+De todos modos, de este análisis de interpretabilidad del modelo, la organzición puede encontrar ciertos términos de importancia. Por ejemplo, al notar la alta relación entre el término *mackenbach*, Johan Mackenbach e invetigación y políticas de Salud Pública, se puede concluir que esta es una persona relevante para las acciones de la ONU sobre el ODS 3, sea para consultarle y tomar información de sus investigaciones.
+
+# Conclusiones
+
+Los resultados del modelo permitieron clasificar las opiniones en función de sus términos más relevantes. Entre ellos, se destacan principalmente términos genéricos como *educación* y *salud* que indican el ODS de la opinión, pero también términos como *mackenbach* u *ocde* que dan más información sobre personas u organziaciones relevantes para las opiniones y estos ODS.
 
 Con base en ello, la organización puede plantear estrategias como:
 
-ODS 3: fortalecer programas de promoción de la salud, talleres de prevención y alianzas con entidades médicas locales.
+* Investigar sobre políticas e investigaciones de personas importantes dado que sus términos son relavantes en las opiniones.
+* Relacionarse y establecer comunicación con organizaciones relevantes dentro de las opiniones para obtener mayor calidad de información y zonas de gestión para lograr los ODS.
+* **En relación a la labor de clasificación del modelo**: Emplear el uso del modelo para clasificar las opiniones de un mayor número de ODS y a partir de los términos relevantes, recopilar información brindada por estos. De este modo se logra una clasificacion eficiente y precisa de las opiniones, y se obtiene mayor guía sobre entidades y conceptos relevantes para estos. Además, con esta información se puede plantear clasificar opiniones por regiones, y encontrar las personas, conceptos y organizaciones importantes para los ODS en estas regiones en etapas previas a campañas de la ONU en estas zonas.
 
-ODS 4: ampliar iniciativas de formación y capacitación, impulsando proyectos de voluntariado enfocados en la enseñanza.
 
-Aunque ODS como el ODS 1 (Fin de la Pobreza)  tuvieron menor representación en el análisis, siguen siendo relevantes y no deben descartarse de futuras iniciativas.
+Aunque ODS como el ODS 1 (Fin de la Pobreza) tuvieron menor representación en el análisis, siguen siendo relevantes y no deben descartarse de futuras iniciativas.
 
 Esta información es valiosa porque ofrece una visión clara de las necesidades y expectativas de la comunidad, lo que permite reservar recursos y acciones con los ODS más relevantes para los beneficiarios. Además, aporta perspectiva para justificar decisiones estratégicas ante aliados y financiadores.
 
@@ -132,4 +143,7 @@ En cuanto al uso de inteligencia artificial generativa, esta se utilizo principa
 ## Bibliografía
 
 [1] D. Sarkar, "Text Classification," in *Text Analytics with Python: A Practitioner's Guide to Natural Language Processing*, 2nd ed. Berkeley, CA, USA: Apress, 2019, ch. 4.
+[2] BBVA, “Johan Mackenbach,” Fundación BBVA. Accessed: Sept. 13, 2025. [Online]. Available: https://www.fbbva.es/ponentes/johan-mackenbach/
+[3] OECD, “The Organisation for Economic Co-operation and Development,” OECD. Accessed: Sept. 13, 2025. [Online]. Available: https://www.oecd.org/en.html
+
 
