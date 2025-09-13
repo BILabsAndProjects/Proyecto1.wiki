@@ -43,7 +43,12 @@ En cuanto a los pasos que se realizaron para preparar los datos, estos se listan
 
 ## Resultados 
 Los métodos de extracción de features utilizados fueron: N-M gramas (1-3, y 1-5), TF-IDF, document similarity y word2vec. De estos métodos, se utilizaron principalmente N-M gramas y TF-IDF debido a su facilidad de adaptarse a los modelos que se realizaron. 
-Los 3 modelos elegidos para implementar fueron: Multinomial Naive Bayes, Regresión Logística y Arboles de Decisión. 
+Los 3 modelos elegidos para implementar fueron: Multinomial Naive Bayes, Regresión Logística y Arboles de Decisión. Sobre estos diferentes métodos de extracción de features y modelos, se eligió el que presentó el mejor desempeño. A continuación se comentan los resultados de cada modelo, para luego hacer enfasis en el escogido y sus resultados finales. 
+### Multinomial Naive Bayes 
+Este modelo se implementó con N-M gramas de (1,1), (1,3) y (1,5) y TF-IDF. Si bien las diferentes variaciones mantuvieron resultados muy altos, la mejor para este caso fue con n-m grama de (1,1), es decir con BoW, en donde se alcanzaron métricas de 94.8% en F1 score y de 96.1% y 94% en precisión y recall respectivamente. 
+
+### Regresión logística
+Para implementar este modelo se utilizó TF-IDF, Word2Vec y N-M gramas. Nuevamente, se lograron obtener resultados muy positivos. Al igual que con MNB, el mejor resultado se obtuvo al utilizar N-M gramas. Este modelo permitió obtener métricas de F1 score 96.5%, precisión de 96.8% y 
 
 ## Reflexión del grupo 
 
