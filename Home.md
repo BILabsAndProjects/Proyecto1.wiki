@@ -28,7 +28,22 @@ En este caso, el entendimiento y preparación de los datos esta fuertemente corr
 
 [Notebook Entendimiento y Modelado ](https://github.com/BILabsAndProjects/Proyecto1/blob/2d02fc0ad8cf4cd701ade24257dff4861668e77d/exploracion_datos.ipynb)
 
+De forma general, las conclusiones que se lograron extraer a partir del proceso de entendimiento de datos fueron las siguientes:
+* Hay completitud en los datos. Los datos con los que se trabajó no tienen valores nulos, constan de 2424 filas y 2 columnas (textos y labels). En donde textos es de tipo objeto y labels de tipo entero. 
+* No hay datos duplicados dentro del dataset. 
+* Todas las opiniones están en español y cuentan con etiquetas 1, 3 o 4. 
+* Hay outliers en los textos respecto a la cantidad de palabras con las que cuenta un comentario. Pero a partir de una prueba ANOVA se concluye que esto no introduce un sesgo significativo. 
+* Las clases están desbalanceadas. La clase 4 consituye el 42% del dataset, la clase 3 el 37% y la clase 1 solo el 21%. 
+* Hay repetición de palabras claves dependiendo de cada clase. 
+
+En cuanto a los pasos que se realizaron para preparar los datos, estos se listan a continuación:
+* Se eliminaron caracteres especiales 
+* Se tokenizaron los documentos
+* Se eliminaron stop word dentro de cada documento
+
 ## Resultados 
+Los métodos de extracción de features utilizados fueron: N-M gramas (1-3, y 1-5), TF-IDF, document similarity y word2vec. De estos métodos, se utilizaron principalmente N-M gramas y TF-IDF debido a su facilidad de adaptarse a los modelos que se realizaron. 
+Los 3 modelos elegidos para implementar fueron: Multinomial Naive Bayes, Regresión Logística y Arboles de Decisión. 
 
 ## Reflexión del grupo 
 
