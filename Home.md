@@ -74,6 +74,8 @@ A partir de esta gráfica, se puede analizar a detalle que sucede con esta clase
 
 Finalmente, se realizó una gráfica de comparación entre todos los modelos con las 3 métricas más relevantes: F1-score, precisión y recall. Al revisar todos los modelos, se puede ver que hay una ligera superioridad del modelo de regresión logística con unigramas, con respecto a los demás modelos. Esto permite definir que es el mejor modelo para este caso en particular. Sin embargo, otros modelos como Multinomial Naive Bayes con unigramas ofrecen resultados muy similares para este problema.  
 
+### Mejor Modelo; Regresión Logística
+
 <img width="1089" height="490" alt="image" src="https://github.com/user-attachments/assets/936bd487-fb56-4acc-89b0-b3ef84c67f47" />
 
 Ya que se ha escogido el mejor modelo, se genera la matriz de confusión correspondiente a aplicar este modelo sobre los datos de prueba. Como se puede ver los resultados del modelo son muy buenos, en donde la gran mayoría de las predicciones son correctas. Dentro de la clase 1, se puede ver que solo hay 2 predicciones incorrectas, cada 1 perteneciente a una de las otras clases. La clase del ODS 3 obtuvo 124 predicciones correctas y 5 incorrectas, de las cuales 4 fueron asignadas a la clase 1 y 1 a la clase del ODS 4. Finalmente, la clase 3 logró 155 predicciones correctas y 2 incorrectas, las cuales ambas fueron asignadas a la clase 1. Los resultados son muy buenos para este modelo, pero dejan ver que el desbalance de clases si llega a tener ciertos efectos en cuanto la mayor cantidad de errores se genera al asignar erroneamente datos a la clase 1. Esto puede atribuirse a que es la clase con menor cantidad de datos lo que hace que sea más dificil diferenciar cuándo un documento pertenece o no a esta clase. 
