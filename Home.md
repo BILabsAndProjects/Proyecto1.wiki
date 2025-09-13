@@ -80,6 +80,22 @@ Ya que se ha escogido el mejor modelo, se genera la matriz de confusión corresp
 
 ![WhatsApp Image 2025-09-13 at 4 56 32 PM](https://github.com/user-attachments/assets/a154fe5f-c6c6-4697-9dd5-9a6f480106d9)
 
+Los resultados del modelo permitieron clasificar las opiniones en función de los ODS más mencionados. Entre ellos, se destacan principalmente el ODS 3 (Salud y Bienestar) y el ODS 4 (Educación de Calidad), lo que evidencia que la comunidad percibe estos temas como prioritarios.
+
+Con base en ello, la organización puede plantear estrategias como:
+
+ODS 3: fortalecer programas de promoción de la salud, talleres de prevención y alianzas con entidades médicas locales.
+
+ODS 4: ampliar iniciativas de formación y capacitación, impulsando proyectos de voluntariado enfocados en la enseñanza.
+
+Aunque ODS como el ODS 1 (Fin de la Pobreza)  tuvieron menor representación en el análisis, siguen siendo relevantes y no deben descartarse de futuras iniciativas.
+
+Esta información es valiosa porque ofrece una visión clara de las necesidades y expectativas de la comunidad, lo que permite reservar recursos y acciones con los ODS más relevantes para los beneficiarios. Además, aporta perspectiva para justificar decisiones estratégicas ante aliados y financiadores.
+
+No obstante, la organización debe validar que los datos de entrenamiento reflejen de manera fiel la opinión general. La desproporción observada en categorías como el ODS 1 respecto a otros ODS podría introducir sesgos en los resultados. Por ello, es recomendable realizar procesos de reentrenamiento con más datos equilibrados y actualizados, asegurando una representación justa de todas las categorías.
+
+Conocer correctamente la distribución de los ODS en las opiniones no solo permite ahorrar recursos frente a métodos de estimación tradicionales, sino también lograr un mejor entendimiento de las prioridades percibidas por la comunidad, lo cual se traduce en decisiones más informadas y proyectos más sostenibles.
+
 ## Reflexión del grupo 
 
 Al inicio de esta Wiki se determinaron las responsabilidades de cada uno de los integrantes, a continuación se hace una reflexión del trabajo de cada uno 
