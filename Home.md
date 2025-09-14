@@ -109,6 +109,8 @@ No obstante, la organización debe validar que los datos de entrenamiento reflej
 
 Conocer correctamente la distribución de los ODS en las opiniones no solo permite ahorrar recursos frente a métodos de estimación tradicionales, sino también lograr un mejor entendimiento de las prioridades percibidas por la comunidad, lo cual se traduce en decisiones más informadas y proyectos más sostenibles.
 
+Las predicciones 
+
 ## Reflexión del grupo 
 
 Al inicio de esta Wiki se determinaron las responsabilidades de cada uno de los integrantes, a continuación se hace una reflexión del trabajo de cada uno 
