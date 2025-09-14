@@ -1,5 +1,7 @@
 # Proyecto 1: Clasificación de las opiniones de la ciudadanía con los Objetivos de Desarrollo Sostenible (ODS) 1, 3 y 4
 
+### [Video Sustentación Etapa 1](https://youtu.be/w9kBvR1pvyc)
+
 ## Trabajo en Grupo 
 
 ### Integrantes:
