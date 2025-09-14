@@ -2,6 +2,8 @@
 
 ### [Video Sustentación Etapa 1](https://youtu.be/w9kBvR1pvyc)
 
+[Presentación utilizada en el video](https://www.canva.com/design/DAGy4IVe0c0/i0Y8J9Tf_fF6kObB9-FQDg/edit?utm_content=DAGy4IVe0c0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## Trabajo en Grupo 
 
 ### Integrantes:
