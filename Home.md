@@ -111,7 +111,8 @@ No obstante, la organización debe validar que los datos de entrenamiento reflej
 
 Conocer correctamente la distribución de los ODS en las opiniones no solo permite ahorrar recursos frente a métodos de estimación tradicionales, sino también lograr un mejor entendimiento de las prioridades percibidas por la comunidad, lo cual se traduce en decisiones más informadas y proyectos más sostenibles.
 
-Las predicciones 
+Las predicciones basadas en los datos de pruebas dados se encuentran en el siguiente link
+[Datos de prueba proyecto con predicciones](https://github.com/BILabsAndProjects/Proyecto1/blob/8131a4440e82e464f808149faec2c8344071ca9c/Datos%20de%20prueba_proyecto_con_predicciones.xlsx)
 
 ## Reflexión del grupo 
 
