@@ -26,7 +26,7 @@ Para ver en detalle el canvas se puede acceder a él desde este link: [Canvas Ap
 ## Entendimiento y preparación de datos - Modelado y evaluación
 En este caso, el entendimiento y preparación de los datos esta fuertemente correlacionado con el desarrollo de los modelos para la tarea de aprendizaje automático, por lo tanto todo su desarallo puede ser encontrado en el siguiente notebook dentro del repositorio. Cabe aclarar de que en caso que se desee ejecutar el notebook nuevamente, este debe estar en una carpeta con los datos para garantizar el funcionamiento correcto del notebook. 
 
-[Notebook Entendimiento y Modelado ](https://github.com/BILabsAndProjects/Proyecto1/blob/2d02fc0ad8cf4cd701ade24257dff4861668e77d/exploracion_datos.ipynb)
+[Notebook Entendimiento y Modelado ](proyecto.ipynb)
 
 De forma general, las conclusiones que se lograron extraer a partir del proceso de entendimiento de datos fueron las siguientes:
 * Hay completitud en los datos. Los datos con los que se trabajó no tienen valores nulos, constan de 2424 filas y 2 columnas (textos y labels). En donde textos es de tipo objeto y labels de tipo entero. 
