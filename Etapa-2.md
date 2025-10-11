@@ -1,1 +1,4 @@
 ### Proceso de automatización y construcción del API
+
+Para automatizar el proceso de entrenamiento y predicciones del modelo, se implementó una pipeline para manejar el proceso. Este pipeline se encarga de tokenizar los textos, generar los features con un CountVectorizer definido con unigramas debido a los resultados de la etapa prevía de este proyecto, y generar el modelo de clasificación a partir de una regresión logística con 1000 iteraciones como máximo definido. 
+Esta pipeline se realiza usando cloudpickle debido a lasfacilidades que permite para usar transformaciones especificas y poder exportarlas dentro del archivo del modelo. El pipeline que se implementa se encuentra definido dentro del archivo `pipeline.ipynb` y hace uso de la clase adicional definida en el archivo `WordTokenizer.py`. 
