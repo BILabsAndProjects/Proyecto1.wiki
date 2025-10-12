@@ -18,6 +18,22 @@
 
 ## Estructura del repositorio 
 A continuación se detalla la estructura del repositorio con el fin de que este sea fácilmente navegable. 
+### Carpetas:
+* datos: contiene los archivos de datos de la entrega pasada
+* datos_pruebas_sinteticos: contiene los archivos con los datos sintéticos adicionales para pruebas. Incluye datos etiquetados y no etiquetados.
+* df_retrain: contiene los archivos con los datos que se utilizan para el reentrenamiento
+* fastAPI: contiene los archivos de definición y funcionamiento del API
+* frontend
+### Archivos:
+* proyecto_etapa1: archivo previo con el desarrollo del modelo presentado en la etapa 1
+* proyecto_etapa2_aug: archivo detallado del proceso de aumentación de datos
+* proyecto_etapa2_pipeline: archivo donde se detalla el desarrollo del pipeline para automatizar el proceso de entrenamiento y uso del modelo.
+* WordTokenizer: archivo para almacenar la clase especial utilizada dentro del pipeline
+* pipeline.cloudpkl: archivo generado sobre el pipeline del modelo
+* proyecto_generar_pruebas
+* docker_compose: archivo de definición del contenedor
+
+# Desarrollo
 ## Aumentación de datos y reentrenamiento del modelo
 
 ## Proceso de automatización 
