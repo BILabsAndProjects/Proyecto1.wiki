@@ -115,16 +115,31 @@ El segundo endpoint se encuentra con la ruta `retrain`. Dentro del este endpoint
 
 ### Metodos de reentrenamiento 
 A continuación, se revisan diferentes métodos de reentrenamiento analizando sus ventajas y desventajas y decidiendo cuál implementar dentro del modelo final.
-### Método 1: Reentrenamiento completo
-Este método consiste en tomar las nuevas instancias y reentrenar todo el modelo al unir los sets de datos. Entre las ventajas de este método se incluye que permite un aprendizaje completo del modelo, lo que lo puede hacer más robusto frente a diferentes casos. Sin embargo, entre sus desventajas se reslata que requiere más tiempo y tiene un costo computacional más elevado, lo que dependiendo de la aplicación puede no ser deseado.
+#### Método 1: Reentrenamiento completo
+Este método consiste en tomar las nuevas instancias y reentrenar todo el modelo al unir los sets de datos. Entre las ventajas de este método se incluye que permite un aprendizaje completo del modelo, lo que lo puede hacer más robusto frente a diferentes casos. Sin embargo, entre sus desventajas se resalta que requiere más tiempo y tiene un costo computacional más elevado, lo que dependiendo de la aplicación puede no ser deseado.
  
+#### Método 2: Reentrenamiento incremental
 
+Algunos tipos de modelos permiten un reentrenamiento parcial en donde se procesa sobre los datos nuevos nada más. Esto resulta útil para modelos que no tengan los recursos para soportar un entrenamiento completo, o requieran aplicaciones más rápidas en tiempo. Sin embargo, una de las desventajas de este método es que no todos los modelos lo soportan. En particular, `Logistic Regression` no soporta este tipo de reentrenamiento a diferencia de modelos como `SGDClassifier` y `PassiveAggressiveClassifier` lo cual lo hace incompatible para este caso. 
+
+#### Método 3: Ventanas de tiempo
+En algunos contextos resulta útil e interesante utilizar un reentrenamiento con ventanas de tiempo. Esto significa que se van eliminando los datos más viejos y se mantienen los nuevos. Esto tiene sentido para problemas en los que el comportamiento de las distribuciones cambia y se presentan situaciones cambiantes con el tiempo que pueden no ser representadas correctamente a partir de los datos nuevos. 
+En este problema en particular, siempre se desea clasificar los datos entre 3 ODS que no cambian de definición. Esto hace que el uso de ventanas de tiempo no sea necesariamente el más adecuado. Es así como una de las ventajas de este método es que permite adaptarse mejor a los nuevos datos y darles más relevancia, lo que ayuda cuando cambian los patrones a lo largo del tiempo. Sin embargo, una de las desventajas de este método es que si los patrones no cambian, se puede llegar a perder información útil para el desempeño del modelo. 
+
+#### Método 4: Reentrenamiento completo con ajuste de peso
+Finalmente, se propone nuevamente el uso de reentrenamiento completo del modelo pero se usa un ajuste de pesos dentro del modelo. La ventaja de esto es que además de usar todos los datos, ajusta el peso de clases para responder frente a casos en los que se genere desbalanceo de clases. Esto puede ayudar a que si los datos nuevos generan un desbalance, el modelo compense este comportamiento automáticamente. Sin embargo, las desventajas de la implementación original se mantienen ya que al ser un reentrenamiento completo es computacionalmente complejo. 
+
+Al implementar los métodos se obtuvieron las siguientes métricas: 
 | Método| F1-Score| Precision         | Recall     |
 |-----------|--------------|--------------|--------------|
 | 1 | 95.7% | 95.7% |95.8%|
-| 2 | 95.7% | 95.7% |95.8%|
-| 3 | 95.7% | 95.7% |95.8%|
+| 2 | 94.7% | 94.8% |94.7%|
+| 3 | 94.7% | 94.7% |94.7%|
 | 4 | 95.7% | 95.7% |95.8%|
+
+A partir de las métricas obtenidas se elige la opción de reentrenamiento completo con ajuste de pesos. Cuando se evalua contra las métricas de reentrenamiento completo sin peso sobre el mismo dataset se puede ver que el resultado es favorable. 
+Dentro del endpoint esta es la solución que se implementa. Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el archivo en el que se guardan los datos con los que se entrena y se actualiza así mismo el modelo con el que se generan las predicciones, guardando la versión como la más reciente para trabajar con ella. Esto hace que sea persistente la aplicación.
+
 ## Desarrollo de la aplicación
 
 ## Resultados
