@@ -137,8 +137,8 @@ Al implementar los métodos se obtuvieron las siguientes métricas:
 | 3 | 94.7% | 94.7% |94.7%|
 | 4 | 95.7% | 95.7% |95.8%|
 
-A partir de las métricas obtenidas se elige la opción de reentrenamiento completo con ajuste de pesos. Cuando se evalua contra las métricas de reentrenamiento completo sin peso sobre el mismo dataset se puede ver que el resultado es favorable. 
-Dentro del endpoint esta es la solución que se implementa. Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el archivo en el que se guardan los datos con los que se entrena y se actualiza así mismo el modelo con el que se generan las predicciones, guardando la versión como la más reciente para trabajar con ella. Esto hace que sea persistente la aplicación.
+A partir de las métricas obtenidas se elige la opción de reentrenamiento completo con ajuste de pesos. A simple vista no se detectan diferencias entre el método 1 y 4, sin embargo, la elección se justifica al comparar el caso en el que los datos están más desbalanceados. Como se puede ver dentro del notebook las métricas del método 1 cuando se genera el desbalance tienen un peor desempeño. Es por esto que dentro del endpoint esta es la solución que se implementa. 
+Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el archivo en el que se guardan los datos con los que se entrena y se actualiza así mismo el modelo con el que se generan las predicciones, guardando la versión como la más reciente para trabajar con ella. Esto hace que sea persistente la aplicación.
 
 ## Desarrollo de la aplicación
 
