@@ -27,7 +27,7 @@ A continuación se detalla la estructura del repositorio con el fin de que este 
 ### Archivos:
 * proyecto_etapa1: archivo previo con el desarrollo del modelo presentado en la etapa 1
 * proyecto_etapa2_aug: archivo detallado del proceso de aumentación de datos. Cuenta con las métricas del modelo de la etapa 1, la evaluación del modelo de la etapa 1 con el dataset entregado para esta entrega, una nueva iteración del modelo entrenado con la concatenación de datasets, una segunda iteración del modelo con aumento de los datos de entrenamiento para balancear las clases y una comparación entre el modelo sin aumentación y el modelo con aumentación. 
-* proyecto_etapa2_pipeline: archivo donde se detalla el desarrollo del pipeline para automatizar el proceso de entrenamiento y uso del modelo.
+* pipeline: notebook donde se detalla el desarrollo del pipeline para automatizar el proceso de entrenamiento y uso del modelo.
 * WordTokenizer: archivo para almacenar la clase especial utilizada dentro del pipeline
 * pipeline.cloudpkl: archivo generado sobre el pipeline del modelo
 * proyecto_generar_pruebas: Archivo donde se hace la generación de datos con IA gen para probar el modelo. Incluye tanto los datos etiquetados, usando como referencia los datasets de entregas pasadas como datos no etiquetados. Estos son usados para mirar como funciona la aplicación con datos que no ha visto antes. 
@@ -81,13 +81,50 @@ Esta pipeline se realiza usando cloudpickle debido a las facilidades que permite
 
 Dentro de `WordTokenizer.py` se define la clase `WordTokenizerTransformer` que hace uso de nltk para eliminar ciertos caracteres especiales de los textos y tokenizarlos de manera adecuada. Esto es útil para la implementación ya que hace que el modelo no se vea sesgado por stop words y reconozca patrones más fácilmente. 
 
-Finalmente, para entrenar el modelo el pipeline recibe como entrada los datos X, y. En donde X hace referencia a la columna de textos y y hace referencia a los labels asociados a cada texto. Con el fin de poder obtener métricas sobre este modelo al entrenarlo, se genera la división de datos entre train y test antes de entrenar el modelo. Con los datos de test se obtienen las métricas correspondientes.
+Finalmente, para entrenar el modelo el pipeline recibe como entrada los datos X, y. En donde X hace referencia a la columna de textos y y hace referencia a los labels asociados a cada texto. Con el fin de poder obtener métricas sobre este modelo al entrenarlo, se genera la división de datos entre train y test antes de entrenar el modelo. Con los datos de test se obtienen las métricas correspondientes. Todo este proceso más detallado se puede ver dentro del archivo `pipeline.ipynb`.
+
 ## Construcción del API
-Se utilizó FastAPI para este numeral. Con esto, dentro de la carpeta FastAPI del proyecto se encuentra el código que incluye la definición de los 2 endpoints requeridos. Esto se puede ver dentro del archivo `main.py`.
+Se utilizó FastAPI para este numeral. Con esto, dentro de la carpeta FastAPI del proyecto se encuentra el código que incluye la definición de los 2 endpoints requeridos. Dentro de `main.py` se definen los endpoints de la aplicación. En `DataModel` se definen las estructuras que reciben las peticiones y en `PredictionModel` se define el llamado al modelo entrenado a partir del uso del archivo generado con cloudpickle. 
+
 Para poder utilizar el API es necesario ubicarse sobre la carpeta correspondiente y utilizar el comando `uvicorn main:app --reload`.
 ### Primer endpoint
-El primer endpoint se encuentra con la ruta `predict`. Como 
+El primer endpoint se encuentra con la ruta `predict`. Este primer endpoint es de tipo post y se utiliza para generar predicciones sobre una o multiples instancias recibidas por parámetros. Este endpoint usa un DataModel definido que permite el ingreso de los textos como una lista de string en formato JSON. Haciendo uso del modelo, utiliza el método predict_proba con el cual se devuelven las probabilidades de que el dato pertenezca a cada una de las clases. Estos resultados se procesan y se devuelven con el formato JSON 
 
+{
+
+    prediction: [int], 
+    
+    probabilities:[int]
+}
+
+### Segundo endpoint
+El segundo endpoint se encuentra con la ruta `retrain`. Dentro del este endpoint de genera el reentrenamiento del modelo. Este usa un DataModel que incluye una lista de textos y una lista de labels que le corresponden a cada texto. Con esto, y haciendo uso de los datos originales se aplica el método de reentrenamiento seleccionado. Al aplicar el reentrenamiento se generan las métricas del modelo y se devuelve un JSON con la estructura:
+
+ {
+    
+        "precision": float, 
+
+        "recall": float,
+
+        "f1_score": float,
+
+        "precision_per_class": [float],
+
+        "recall_per_class": [float]
+}
+
+### Metodos de reentrenamiento 
+A continuación, se revisan diferentes métodos de reentrenamiento analizando sus ventajas y desventajas y decidiendo cuál implementar dentro del modelo final.
+### Método 1: Reentrenamiento completo
+Este método consiste en tomar las nuevas instancias y reentrenar todo el modelo al unir los sets de datos. Entre las ventajas de este método se incluye que permite un aprendizaje completo del modelo, lo que lo puede hacer más robusto frente a diferentes casos. Sin embargo, entre sus desventajas se reslata que requiere más tiempo y tiene un costo computacional más elevado, lo que dependiendo de la aplicación puede no ser deseado.
+ 
+
+| Método| F1-Score| Precision         | Recall     |
+|-----------|--------------|--------------|--------------|
+| 1 | 95.7% | 95.7% |95.8%|
+| 2 | 95.7% | 95.7% |95.8%|
+| 3 | 95.7% | 95.7% |95.8%|
+| 4 | 95.7% | 95.7% |95.8%|
 ## Desarrollo de la aplicación
 
 ## Resultados
