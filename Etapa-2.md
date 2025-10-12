@@ -26,15 +26,53 @@ A continuación se detalla la estructura del repositorio con el fin de que este 
 * frontend
 ### Archivos:
 * proyecto_etapa1: archivo previo con el desarrollo del modelo presentado en la etapa 1
-* proyecto_etapa2_aug: archivo detallado del proceso de aumentación de datos
+* proyecto_etapa2_aug: archivo detallado del proceso de aumentación de datos. Cuenta con las métricas del modelo de la etapa 1, la evaluación del modelo de la etapa 1 con el dataset entregado para esta entrega, una nueva iteración del modelo entrenado con la concatenación de datasets, una segunda iteración del modelo con aumento de los datos de entrenamiento para balancear las clases y una comparación entre el modelo sin aumentación y el modelo con aumentación. 
 * proyecto_etapa2_pipeline: archivo donde se detalla el desarrollo del pipeline para automatizar el proceso de entrenamiento y uso del modelo.
 * WordTokenizer: archivo para almacenar la clase especial utilizada dentro del pipeline
 * pipeline.cloudpkl: archivo generado sobre el pipeline del modelo
-* proyecto_generar_pruebas
+* proyecto_generar_pruebas: Archivo donde se hace la generación de datos con IA gen para probar el modelo. Incluye tanto los datos etiquetados, usando como referencia los datasets de entregas pasadas como datos no etiquetados. Estos son usados para mirar como funciona la aplicación con datos que no ha visto antes. 
 * docker_compose: archivo de definición del contenedor
 
 # Desarrollo
 ## Aumentación de datos y reentrenamiento del modelo
+
+Todo el proceso puede ser encontrado en el notebook: [Notebook Aumentación de datos](https://github.com/BILabsAndProjects/Proyecto1/blob/9d5842a0cbaf532dd0f01dc7002faad18c3aa722/proyecto_etapa2_aug.ipynb)
+
+Se evidencia la necesidad de aumentar los datos en el modelo al probar con los datos dados para la entrega 2 y ver una desmejora en sus métricas. Para poder generar una aumentación de los datos se utilizan dos estrategias principales. La primera fue combinar el dataset de la entrega 1 y de la entrega 2. Sobre este se genera el split de train, val y test. Es importante que se generara el split en este punto, ya que como se va a a balancear las clases haciendo aumentación de datos con inteligencia artificial generativa, se desea evitar sesgos en los conjuntos de val y test que permiten evaluar correctamente el desempeño del modelo. Este dataset cuenta con los datos limpios, asegurando la calidad de los datos, pero sin tokenizar. 
+
+Ya con el split del nuevo dataset concatenado, se procede a reentrenar el modelo desde 0. El primer paso es tokenizar los textos con la clase `WordTokenizerTransformer` para tokenizar y facilitar más adelante el proceso de automatización. Después se genera una instancia de `CountVectorizer(ngram_range=(1,1))` para poder vectorizar los datos de train y val. De la misma manera, se genera una nueva instancia del modelo  `LogisticRegression(max_iter=1000, random_state=42)` para después entrenar el modelo de concatenación y evaluarlo con los datos de validación. 
+
+Ya con esos resultados, se realiza a hacer la aumentación de datos con IA generativa sobre el conjunto de entrenamiento para balancear las clases. Para esto se llama la llave de OpenAI, se calcula cuantos ejemplo se necesitan por clase para balancear el dataset y se crea un datframe de train extendido con el prompt:
+
+Genera {n_to_generate} opiniones ciudadanas breves (1–2 oraciones) en español (Colombia),
+realistas y respetuosas, sobre problemáticas locales que correspondan al ODS {clase}.
+Requisitos:
+- TODAS deben pertenecer exclusivamente al ODS {clase}.
+- Varía zona (urbano/rural), actores e instituciones; evita datos personales.
+- Mantén neutralidad política.
+- Devuelve SOLO JSON: lista de objetos con llaves "textos" (string) y "labels" (entero {clase}).
+Ejemplos de inspiración:
+{chr(10).join(f"- {s}" for s in seeds) if seeds else "- (sin ejemplos de contexto)"}
+
+Con los datos ya generados en el nuevo dataframe, se guardan en un excel en la ruta `df_retrain/datos_retrain.xlsx` para no tener que volver a generar los datos cuando se necesiten nuevamente.
+
+Ya con el nuevo conjunto de entrenamiento, se procede nuevamente a instanciar un tokenizador, un vectorizador y un modelo para entrenar (con los datos nuevos de train). Deben ser nuevas instancias(tanto el vectorizador de train como el de val, asi sean los mismos datos) para evitar filtraciones entre modelos. Al entrenar y evaluar los datos con el conjunto de validación, se ve el correcto funcionamiento del modelo por lo que se realiza la comparación entre modelos con los datos de test que no han sido evaluados por ningún modelo hasta el momento. 
+
+Al hacer la comparación se encuentran los resultados presentados en la siguiente tabla:
+
+
+| Clase / Métrica | **Precisión (sin aumento)** | **Recall (sin aumento)** | **F1-Score (sin aumento)** | **Precisión (con aumento)** | **Recall (con aumento)** | **F1-Score (con aumento)** | **Soporte** |
+|------------------|-----------------------------|---------------------------|-----------------------------|-----------------------------|---------------------------|-----------------------------|--------------|
+| **ODS 1** | 0.98 | 0.94 | 0.96 | 0.98 | 0.96 | 0.97 | 51 |
+| **ODS 3** | 0.99 | 0.98 | 0.98 | 0.96 | 0.98 | 0.97 | 97 |
+| **ODS 4** | 0.96 | 0.99 | 0.98 | 0.97 | 0.96 | 0.97 | 105 |
+| **Exactitud** | — | — | 0.98 | — | — | 0.97 | 253 |
+| **Promedio macro** | 0.98 | 0.97 | 0.97 | 0.97 | 0.97 | 0.97 | 253 |
+| **Promedio ponderado** | 0.98 | 0.98 | 0.98 | 0.97 | 0.97 | 0.97 | 253 |
+
+Al analizar los modelos, se observa un comportamiento muy similar entre ellos. La principal diferencia radica en que, sin aumento de datos, el modelo basado únicamente en la concatenación presenta un mejor desempeño en los ODS 3 y ODS 4, con un f1-score de 0.98 frente a 0.97 en el modelo con datos aumentados. No obstante, se evidencia una mejora en el f1-score del ODS 1, que pasa de 0.96 en el modelo sin aumentación a 0.97 en el modelo con datos generados, destacándose especialmente el incremento en el recall, que aumenta de 0.94 a 0.96.
+
+En términos generales, debido a la marcada diferencia entre las clases, las mejoras entre modelos son mínimas. Sin embargo, la aplicación de técnicas de aumentación permitió una mejora notable en la clasificación del ODS 1, uno de los principales objetivos del ajuste, dado que representaba una de las debilidades del modelo inicial.
 
 ## Proceso de automatización 
 Para automatizar el proceso de entrenamiento y predicciones del modelo, se implementó una pipeline para manejar el proceso. Este pipeline se encarga de tokenizar los textos, generar los features con un CountVectorizer definido con unigramas debido a los resultados de la etapa prevía de este proyecto, y generar el modelo de clasificación a partir de una regresión logística con 1000 iteraciones como máximo definido. No se incluyen etapas adicionales de procesamiento de datos ya que se parte del análisis del dataset con el que se trabaja y se confirma que no se cuentan con problemas de calidad que se deban arreglar dentro del pipeline. 
