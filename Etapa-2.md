@@ -142,7 +142,14 @@ Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el arc
 
 ## Desarrollo de la aplicación
 
-## Conclusiones
+*Para desplegar la aplicación y probar su funcionamineto por favor remitirse al [README.md](https://github.com/BILabsAndProjects/Proyecto1/blob/main/README.md) del repositorio*
+
+**Usuario/rol de la organización que va a utilizar la aplicación**: El la aplicación puede ser utilizada por un usuario del departamento de analítica de datos que tenga la tarea de limpiar y etiquetar datos de opiniones de ODS 1,3 y 4 en Colombia, y para esto utilizaría la pantalla de predicción, la cual etiqueta grandes cantidades de opiniones con el último modelo entrenado. De todos modos, se recomiendo que el usuario que tenga acceso a la aplicación tenga un rol de mayor experticia en el negocio ya que la aplicación también permite el reentrenamiento del modelo con visualización de métricas. Este usuario debe tener el conocimiento suficiente para evaluar el desempeño del modelo y tener el poder y los datos para efectuar la acción de reetrenar el modelo de clasificación.
+
+**Importancia para el negocio**: La aplicación puede apoyar en el proceso de etiquetación de opiniones de ODS para un futuro análisis que requiera los datos ya etiquetados. El proceso de negocio de etiquetado de opiniones será beneficiado por el ahorro de tiempo de la labor manual equivalente. Este rol ahora puede usar su tiempo y energía no en leer y etiquetar cada opinión, sino en analizar el desempeño del modelo e identificar rápidamente aquellas pocas opiniones de las cuales el modelo no tiene tanta seguridad en su clasificación. Además, se puede enfocar en otros procesos de negocio como el análisis del contenido de las opiniones ya segmentadas por ODS gracias a la etiquetación automática hecha por nuestro sistema.
+
+
+# Conclusiones
 
 A partir del desarrollo de este proyecto se pudo generar una aplicación web funcional, desplegada en Docker para clasificación de comentarios de texto sobre los ODS 1, 3 y 4, y reentrenamiento de modelos. Por medio de esta, se pretende impulsar los objetivos del negocio dando una herramientas completa, intuitiva y visualmente atractica que permitirá fácilmente cumplir con 2 funciones claves. La primera función consiste en la predicción del ODS asociado a uno o múltiples comentarios. La segunda función consiste en el reentrenamiento del modelo a partir de un archivo con múltiples datos. 
 
@@ -152,6 +159,10 @@ En el contexto colombiano, esto es útil como una herramienta de análisis que a
 A continuación se incluye la reflexión sobre el trabajo de cada integrante y el uso de herramientas para el desarrollo de este. 
 
 **Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo y depuración de código. 
+
+**Ingeniero de software responsable del desarrollo de la aplicación web, integración con el backend y despliegue del sistema:** David Tobón Molina. 
+
+Se encargó del desarrollo de la API para mejorar la integración con el frontend y con los objetivos analíticos y de negocio. Además, se encargó del diseño y desarrollo de la interfaz web y el despliegue del sistema en contenedores Docker. Para esto invirtió alrededor de 8 horas distribuidas a lo largo de 2 días. Durante el desarrollo de sus tareas utilizó la Inteligencia Artificial Generativa para mejorar el diseño de la interfaz del frontend y que fuera visualmente organizada y limpia.
 
 ## Distribución de la carga 
 
