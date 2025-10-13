@@ -142,9 +142,16 @@ Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el arc
 
 ## Desarrollo de la aplicación
 
-## Resultados
-
 ## Conclusiones
+
+A partir del desarrollo de este proyecto se pudo generar una aplicación web funcional, desplegada en Docker para clasificación de comentarios de texto sobre los ODS 1, 3 y 4, y reentrenamiento de modelos. Por medio de esta, se pretende impulsar los objetivos del negocio dando una herramientas completa, intuitiva y visualmente atractica que permitirá fácilmente cumplir con 2 funciones claves. La primera función consiste en la predicción del ODS asociado a uno o múltiples comentarios. La segunda función consiste en el reentrenamiento del modelo a partir de un archivo con múltiples datos. 
+
+En el contexto colombiano, esto es útil como una herramienta de análisis que automatiza procesos de clasificación y puede repercuitr positivamente en la generación de estrategias y análisis de percepción asociado al desarrollo de los ODS en Colombia. A partir del entendimiento de los comentarios del público general, se puede entender en que acciones se debe priorizar la acción y encaminar la gestión, de forma que sea más eficiente, apropiada y contundente. 
+
+## Reflexión de grupo
+A continuación se incluye la reflexión sobre el trabajo de cada integrante y el uso de herramientas para el desarrollo de este. 
+
+**Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo. 
 
 ## Distribución de la carga 
 
@@ -155,3 +162,14 @@ Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el arc
 | Laura Sofia Murcia Carreño   | 33.33%  |
 
  
+## Referencias
+
+[1] “LogisticRegression”. scikit-learn. Accedido el 13 de octubre de 2025. [En línea]. Disponible: https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html
+
+[2] M. Gusarova. “How to improve logistic regression in imbalanced data with class weights”. Medium. Accedido el 13 de octubre de 2025. [En línea]. Disponible: https://medium.com/@data.science.enthusiast/how-to-improve-logistic-regression-in-imbalanced-data-with-class-weights-1693719136aa
+
+[3] M. Mohapatra. “Retrain or Refresh? Updating Machine Learning Models the Right Way”. Medium. Accedido el 13 de octubre de 2025. [En línea]. Disponible: https://mhmohapatra.medium.com/retrain-or-refresh-updating-machine-learning-models-the-right-way-820098a9a3b2
+
+[4] M. Mohapatra. “Taking the Next Step: Improvising and Retraining Your First ML Model in Python”. Medium. Accedido el 13 de octubre de 2025. [En línea]. Disponible: https://mhmohapatra.medium.com/taking-the-next-step-improvising-and-retraining-your-first-ml-model-in-python-41a14ec96f1f
+
+[5] “Model Retraining: Why & How to Retrain ML Models?” AIMultiple. Accedido el 13 de octubre de 2025. [En línea]. Disponible: https://research.aimultiple.com/model-retraining/
