@@ -151,7 +151,7 @@ En el contexto colombiano, esto es útil como una herramienta de análisis que a
 ## Reflexión de grupo
 A continuación se incluye la reflexión sobre el trabajo de cada integrante y el uso de herramientas para el desarrollo de este. 
 
-**Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo. 
+**Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo y depuración de código. 
 
 ## Distribución de la carga 
 
