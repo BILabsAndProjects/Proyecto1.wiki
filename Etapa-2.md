@@ -1,4 +1,6 @@
-## [Video de sustentación](https://youtu.be/hTlhM1-Hg9c)
+## Video de sustentación
+
+[Video de sustentación](https://youtu.be/hTlhM1-Hg9c)
 
 ## Trabajo en Grupo 
 
@@ -177,7 +179,13 @@ En el contexto colombiano, esto es útil como una herramienta de análisis que a
 ## Reflexión de grupo
 A continuación se incluye la reflexión sobre el trabajo de cada integrante y el uso de herramientas para el desarrollo de este. 
 
-**Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo y depuración de código. 
+**Líder de proyecto e Ingeniera de datos:** Maria Alejandra Angulo Mejia
+
+Se encargó de realizar la evaluación del modelo anterior y la aumentación de datos para balancear las clases, así como generar los archivos de prueba para la prueba de la aplicación, asi como en parte de la documentación del proyecto. Para esto se inviertieron 7h distribuidas en 3 días. En cuanto el uso de inteligencia artificial generativa se utilizó para generar los datos sintéticos, garantizando que tomaran de referencia los datos dados por el equipo de Inteligencia de Negocio, y corrección de estilo cuando fue necesario. 
+
+**Ingeniera de software responsable del diseño de la aplicación y resultados:** Laura Sofia Murcia Carreño. 
+
+Se encargó del desarrollo de la API, automatización de procesos con pipelines, investigación de métodos de reentrenamiento y documentación de resultados generales. Para esto se invirtieron alrededor de 8 horas distribuidas en 3 días. En cuanto al uso de inteligencia artificial generativa, su uso fue mínimo. En donde las principales funciones para las que se utilizó incluyen corrección de estilo y depuración de código. 
 
 **Ingeniero de software responsable del desarrollo de la aplicación web, integración con el backend y despliegue del sistema:** David Tobón Molina. 
 
