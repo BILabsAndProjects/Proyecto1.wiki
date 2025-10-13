@@ -20,18 +20,18 @@
 A continuación se detalla la estructura del repositorio con el fin de que este sea fácilmente navegable. 
 ### Carpetas:
 * `datos`: contiene los archivos de datos de la entrega pasada
-* datos_pruebas_sinteticos: contiene los archivos con los datos sintéticos adicionales para pruebas. Incluye datos etiquetados y no etiquetados.
-* df_retrain: contiene los archivos con los datos que se utilizan para el reentrenamiento
-* fastAPI: contiene los archivos de definición y funcionamiento del API
-* frontend
+* `datos_pruebas_sinteticos`: contiene los archivos con los datos sintéticos adicionales para pruebas. Incluye datos etiquetados y no etiquetados.
+* `df_retrain`: contiene los archivos con los datos que se utilizan para el reentrenamiento.
+* `fastAPI`: contiene los archivos de definición y funcionamiento del API.
+* `frontend`: contiene los archivos de la interfaz web de la aplicación.
 ### Archivos:
-* proyecto_etapa1: archivo previo con el desarrollo del modelo presentado en la etapa 1
-* proyecto_etapa2_aug: archivo detallado del proceso de aumentación de datos. Cuenta con las métricas del modelo de la etapa 1, la evaluación del modelo de la etapa 1 con el dataset entregado para esta entrega, una nueva iteración del modelo entrenado con la concatenación de datasets, una segunda iteración del modelo con aumento de los datos de entrenamiento para balancear las clases y una comparación entre el modelo sin aumentación y el modelo con aumentación. 
+* `proyecto_etapa1.ipynb`: archivo previo con el desarrollo del modelo presentado en la etapa 1
+* `proyecto_etapa2_aug.ipynb`: archivo detallado del proceso de aumentación de datos. Cuenta con las métricas del modelo de la etapa 1, la evaluación del modelo de la etapa 1 con el dataset entregado para esta entrega, una nueva iteración del modelo entrenado con la concatenación de datasets, una segunda iteración del modelo con aumento de los datos de entrenamiento para balancear las clases y una comparación entre el modelo sin aumentación y el modelo con aumentación. 
 * pipeline: notebook donde se detalla el desarrollo del pipeline para automatizar el proceso de entrenamiento y uso del modelo.
 * WordTokenizer: archivo para almacenar la clase especial utilizada dentro del pipeline
 * pipeline.cloudpkl: archivo generado sobre el pipeline del modelo
 * proyecto_generar_pruebas: Archivo donde se hace la generación de datos con IA gen para probar el modelo. Incluye tanto los datos etiquetados, usando como referencia los datasets de entregas pasadas como datos no etiquetados. Estos son usados para mirar como funciona la aplicación con datos que no ha visto antes. 
-* docker_compose: archivo de definición del contenedor
+* docker_compose: archivo para el despliegue de los contenedores.
 
 # Desarrollo
 ## Aumentación de datos y reentrenamiento del modelo
