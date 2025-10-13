@@ -90,28 +90,31 @@ Para poder utilizar el API es necesario ubicarse sobre la carpeta correspondient
 ### Primer endpoint
 El primer endpoint se encuentra con la ruta `predict`. Este primer endpoint es de tipo post y se utiliza para generar predicciones sobre una o multiples instancias recibidas por parámetros. Este endpoint usa un DataModel definido que permite el ingreso de los textos como una lista de string en formato JSON. Haciendo uso del modelo, utiliza el método predict_proba con el cual se devuelven las probabilidades de que el dato pertenezca a cada una de las clases. Estos resultados se procesan y se devuelven con el formato JSON 
 
-{
+[
+  {
+    "prediction": int,
+    "probabilities": {
+      "class_id": float
+    }
+  }
+]
 
-    prediction: [int], 
-    
-    probabilities:[int]
-}
 
 ### Segundo endpoint
 El segundo endpoint se encuentra con la ruta `retrain`. Dentro del este endpoint de genera el reentrenamiento del modelo. Este usa un DataModel que incluye una lista de textos y una lista de labels que le corresponden a cada texto. Con esto, y haciendo uso de los datos originales se aplica el método de reentrenamiento seleccionado. Al aplicar el reentrenamiento se generan las métricas del modelo y se devuelve un JSON con la estructura:
 
- {
-    
-        "precision": float, 
-
-        "recall": float,
-
-        "f1_score": float,
-
-        "precision_per_class": [float],
-
-        "recall_per_class": [float]
+{
+  "precision": float,
+  "recall": float,
+  "f1_score": float,
+  "classes": [int],
+  "precision_per_class": [float],
+  "recall_per_class": [float],
+  "confusion_matrix": [[int]],
+  "model_timestamp": string,
+  "model_saved_as": string
 }
+
 
 ### Metodos de reentrenamiento 
 A continuación, se revisan diferentes métodos de reentrenamiento analizando sus ventajas y desventajas y decidiendo cuál implementar dentro del modelo final.
@@ -144,9 +147,25 @@ Es de mencionar, adicionalmente, que al reentrenar el modelo se actualiza el arc
 
 *Para desplegar la aplicación y probar su funcionamineto por favor remitirse al [README.md](https://github.com/BILabsAndProjects/Proyecto1/blob/main/README.md) del repositorio*
 
+### Integración en la organización
+
 **Usuario/rol de la organización que va a utilizar la aplicación**: El la aplicación puede ser utilizada por un usuario del departamento de analítica de datos que tenga la tarea de limpiar y etiquetar datos de opiniones de ODS 1,3 y 4 en Colombia, y para esto utilizaría la pantalla de predicción, la cual etiqueta grandes cantidades de opiniones con el último modelo entrenado. De todos modos, se recomiendo que el usuario que tenga acceso a la aplicación tenga un rol de mayor experticia en el negocio ya que la aplicación también permite el reentrenamiento del modelo con visualización de métricas. Este usuario debe tener el conocimiento suficiente para evaluar el desempeño del modelo y tener el poder y los datos para efectuar la acción de reetrenar el modelo de clasificación.
 
 **Importancia para el negocio**: La aplicación puede apoyar en el proceso de etiquetación de opiniones de ODS para un futuro análisis que requiera los datos ya etiquetados. El proceso de negocio de etiquetado de opiniones será beneficiado por el ahorro de tiempo de la labor manual equivalente. Este rol ahora puede usar su tiempo y energía no en leer y etiquetar cada opinión, sino en analizar el desempeño del modelo e identificar rápidamente aquellas pocas opiniones de las cuales el modelo no tiene tanta seguridad en su clasificación. Además, se puede enfocar en otros procesos de negocio como el análisis del contenido de las opiniones ya segmentadas por ODS gracias a la etiquetación automática hecha por nuestro sistema.
+
+**Riesgos**: los principales riesgos del uso de la aplicación son que los datos que se utilicen en el reentrenamiento tengan características diferentes a los datos utilizados previamente, por lo que el desempeño del nuevo modelo se desplome y se requiera que el equipo de analítica haga un rollback del modelo para utilizar la versión anterior y deba de entrenar un modelo nuevo para clasificar las nuevas opiniones que causarón la disminución en el desempeño del modelo actual.
+
+### Recursos y tecnologías requeridas
+
+Los recursos informáticos requeridos para el sistema son:
+
+* Un servidor Linux con CPU, mínimo 16 GB de memoria RAM y espacio en disco de mínimo 64 GB.
+
+**Tech Stack**
+* Despliegue: Docker
+* Backend: Python 3.12, FastAPI, Scikit-learn, NLTK, cloudpickle.
+* Frontend: JavaScript, React.
+
 
 
 # Conclusiones
