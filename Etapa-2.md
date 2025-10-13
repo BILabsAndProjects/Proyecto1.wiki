@@ -19,7 +19,7 @@
 ## Estructura del repositorio 
 A continuación se detalla la estructura del repositorio con el fin de que este sea fácilmente navegable. 
 ### Carpetas:
-* datos: contiene los archivos de datos de la entrega pasada
+* `datos`: contiene los archivos de datos de la entrega pasada
 * datos_pruebas_sinteticos: contiene los archivos con los datos sintéticos adicionales para pruebas. Incluye datos etiquetados y no etiquetados.
 * df_retrain: contiene los archivos con los datos que se utilizan para el reentrenamiento
 * fastAPI: contiene los archivos de definición y funcionamiento del API
